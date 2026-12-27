@@ -9,7 +9,7 @@ One ultra-polite rule for the shared office microwave, written by
 
 ## The line
 
-> With gratitude: whoever reheats salmon on Friday will be thanked by name in the all-staff email, with a photo of the evidence attached.
+> With gratitude: whoever reheated salmon Friday at 12:04 will be thanked by name in the all-staff email, photo of the evidence attached.
 
 ## Why it works
 

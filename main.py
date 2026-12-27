@@ -3,7 +3,7 @@
 
 from pathlib import Path
 
-LINE = "With gratitude: whoever reheats salmon on Friday will be thanked by name in the all-staff email, with a photo of the evidence attached."
+LINE = "With gratitude: whoever reheated salmon Friday at 12:04 will be thanked by name in the all-staff email, photo of the evidence attached."
 
 
 def main() -> None:
